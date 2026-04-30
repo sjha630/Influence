@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title><centre>Rising Stars</centre></title>
+
+
+<style>
+
+    body {
+
+        font-family: Arial, sans-serif;
+
+        margin: 0;
+
+        background: #f5f5f5;
+
+    }
+
+
+    header {
+
+        text-align: center;
+
+        background: #222;
+
+        color: white;
+
+        padding: 20px;
+
+    }
+
+
+    .search-box {
+
+        margin-top: 10px;
+
+    }
+
+
+    .search-box input {
+
+        padding: 10px;
+
+        width: 250px;
+
+        border-radius: 5px;
+
+        border: none;
+
+    }
+
+
+    .container {
+
+        padding: 20px;
+
+    }
+
+
+    .article {
+
+        display: flex;
+
+        justify-content: space-between;
+
+        background: white;
+
+        padding: 20px;
+
+        border-radius: 10px;
+
+        margin-bottom: 20px;
+
+    }
+
+
+    .article img {
+
+        width: 180px;
+
+        border-radius: 10px;
+
+    }
+
+
+    .content {
+
+        width: 70%;
+
+    }
+
+
+    .links {
+
+        margin-top: 10px;
+
+    }
+
+
+    .links a {
+
+        display: inline-block;
+
+        margin-right: 10px;
+
+        text-decoration: none;
+
+        color: white;
+
+        background: #0077cc;
+
+        padding: 5px 10px;
+
+        border-radius: 5px;
+
+    }
+
+
+    .cards {
+
+        display: flex;
+
+        gap: 15px;
+
+        margin-top: 30px;
+
+    }
+
+
+    .card {
+
+        flex: 1;
+
+        background: white;
+
+        height: 120px;
+
+        border-radius: 10px;
+
+        display: flex;
+
+        justify-content: center;
+
+        align-items: center;
+
+        font-weight: bold;
+
+    }
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+    <h1>RISING STARS</h1>
+
+    <div class="search-box">
+
+        <input type="text" placeholder="Search name...">
+
+    </div>
+
+</header>
+
+
+<div class="container">
+
+
+    <!-- Article -->
+
+    <div class="article">
+
+        <div class="content">
+
+            <h2>Virat Kohli</h2>
+
+            <p>Mr Virat Kohli</p>
+
+
+            <div class="links">
+
+                <a href="#">Instagram</a>
+
+                <a href="#">YouTube</a>
+
+                
+
+            </div>
+
+        </div>
+
+
+      
+       <img src="">
+
+    </div>
+
+
+    <!-- Article -->
+
+    <div class="article">
+
+        <div class="content">
+
+            <h2>Bunty Jha</h2>
+
+            <p> Mr Bunty Jha is a rising influencer on Instagram with 10.2k  followers. He is making reels on fashion, acting and personality. He has also collaborated with some famous brands Himalaya, Garnier etc.</p>
+
+
+            <div class="links">
+
+                <a href="https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.instagram.com/_thebunty08/&ved=2ahUKEwjsrre4l5WUAxV0TmwGHbV_JxoQFnoFCIgBEAE&usg=AOvVaw00VKMyrn6HPxwi-t4SUTCi">Instagram</a>
+
+                <a href="https://youtube.com/@thebuntyjha08?si=_OTsRjCtM7EZLyLA">YouTube</a>
+
+            </div>
+
+        </div>
+       <img src="">
+
+    </div>
+
+
+    <!-- Bottom Cards -->
+
+    <div class="cards">
+
+        <div class="card">Influencer</div>
+
+        <div class="card">Celebrity</div>
+
+        <div class="card">Great Personality</div>
+
+    </div>
+
+
+</div>
+
+</body>
+
+</html>
+
